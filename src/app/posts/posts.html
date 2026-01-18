@@ -1,0 +1,11 @@
+<p>posts works!</p>
+
+<button (click)="fetchPosts()">Show Posts</button>
+
+<div>
+    <ul>
+        <li *ngFor="let post of posts">
+        <p>{{post.title}}</p>
+        </li>
+    </ul>
+</div>

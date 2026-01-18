@@ -1,0 +1,17 @@
+import { HttpClient } from '@angular/common/http';
+import { Injectable } from '@angular/core';
+
+@Injectable({
+  providedIn: 'root',
+})
+export class Product {
+
+  //Dependency Injection
+
+  constructor(private httpclient:HttpClient) {
+
+}
+    getProducts() {
+      return this.httpclient.get("https://fakestoreapi.com/products");
+  }
+}

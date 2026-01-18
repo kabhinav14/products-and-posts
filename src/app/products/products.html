@@ -1,0 +1,12 @@
+<p>products works!</p>
+
+<button (click)="fetchProducts()">Show Product</button>
+
+<div>
+    <ul>
+        <li *ngFor="let product of products">
+        <h1>{{product.title}}</h1>
+        <h2>{{product.price}}</h2>
+        </li>
+    </ul>
+</div>
